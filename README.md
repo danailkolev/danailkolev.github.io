@@ -4,7 +4,7 @@ I’m a computer specialist. I build software and websites, with recent work in 
 
 ## Selected projects
 
-- **NullState Security WebGuard** · A WordPress security plugin for site hardening and traffic monitoring. [WordPress plugin directory](https://wordpress.org/plugins/nullstate-security/)
+- **NullState Security WebGuard** · Website security software with a full edition and a free WordPress plugin. [Official website](https://nullstatesecurity.net/) · [Free WordPress plugin](https://wordpress.org/plugins/nullstate-security/)
 - **NullState Security MailGuard** · Work in progress.
 - **SalesPC** · Our office’s online store. [Visit SalesPC](https://shop.salespc.net/)
 
