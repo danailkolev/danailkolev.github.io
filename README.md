@@ -9,6 +9,7 @@ I’m a computer specialist. I build software and websites, with recent work in 
 - **SalesPC** · Our office’s main site is in progress. [SalesPC](https://salespc.net/)
   - [shop.salespc.net](https://shop.salespc.net/) · Our online store.
   - [ads.salespc.net](https://ads.salespc.net/) · Calculate the cost of a Google or Meta ad and place an order.
+  - [build.salespc.net](https://build.salespc.net/) · Choose components and plan a custom PC build.
 
 ## Research
 
