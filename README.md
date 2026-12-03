@@ -6,7 +6,9 @@ I’m a computer specialist. I build software and websites, with recent work in 
 
 - **NullState Security WebGuard** · Website security software with a full edition and a free WordPress plugin. [Official website](https://nullstatesecurity.net/) · [Free WordPress plugin](https://wordpress.org/plugins/nullstate-security/)
 - **NullState Security MailGuard** · Work in progress.
-- **SalesPC** · Our office’s online store. [Visit SalesPC](https://shop.salespc.net/)
+- **SalesPC** · Our office’s main site is in progress. [SalesPC](https://salespc.net/)
+  - [shop.salespc.net](https://shop.salespc.net/) · Our online store.
+  - [ads.salespc.net](https://ads.salespc.net/) · Calculate the cost of a Google or Meta ad and place an order.
 
 ## Research
 
